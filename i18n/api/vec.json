@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-query+betafeatures-summary": "Ełenca tute łe funsion beta",
+	"apihelp-query+betafeatures-example-1": "Otien tute łe funsion beta disponìbiłi e mostra cuante utense che łe ga ativà",
+	"apihelp-query+betafeatures-param-counts": "Se otenjer el nùmaro de utense che łe ga ativà na serta preferensa."
+}
