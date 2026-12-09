@@ -3,7 +3,8 @@
 		"authors": [
 			"Candalua",
 			"Conky77",
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
 	"betafeatures-auto-enroll": "Ativar automadegamente łe nove funsion in proa",
@@ -15,7 +16,12 @@
 	"betafeatures-feature-autoenrolled": "Auto-enrolled feature",
 	"mw-ui-feature-discuss": "Discusion",
 	"mw-ui-feature-info": "Informasion",
+	"mw-ui-feature-requirements-betafeatures": "Sta funsion ła domànda che {{PLURAL:$1|ła seguente funsion ła sia ativada|łe seguenti funsion łe sia ativade}}:",
+	"mw-ui-feature-requirements-browser": "{{PLURAL:$1|El seguente browser no'l xe suportà|I seguenti browser no i xe suportà}}:",
+	"mw-ui-feature-requirements-javascript": "Sta funsion ła domànda JavaScript.",
+	"mw-ui-feature-requirements-skins": "Sta funsion ła funsiona soło co {{PLURAL:$1|el seguente aspeto|i seguenti aspeti}}:",
 	"mw-ui-feature-user-count": "{{PLURAL:$1|On utensa ła xe|$1 utense łe xe|0=Nisuna utensa ła xe}} drio proar sto instrumento.",
-	"prefs-betafeatures": "Instrumenti esperimentałi",
+	"prefs-betafeatures": "Funsion beta",
+	"prefs-description-betafeatures": "Prova łe ùltime funsion in sviłupo e dà el to parer.",
 	"tooltip-pt-betafeatures": "Instrumenti esperimentałi"
 }
