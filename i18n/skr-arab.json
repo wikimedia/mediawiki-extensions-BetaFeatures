@@ -1,13 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"betafeatures-extension-type": "بیٹہ خصوصیات",
 	"betafeatures-toplink": "آزمائشی",
 	"mw-ui-feature-discuss": "بحث مباحثہ",
 	"mw-ui-feature-info": "معلومات",
+	"mw-ui-feature-user-count": "{{PLURAL:$1|ہک ورتکار|$1 ورتکار|0=کوئی ورتکار کائنی}} ایہ خاصیت آزمیندے پئے ہن۔",
 	"prefs-betafeatures": "بیٹا خصوصیات",
 	"tooltip-pt-betafeatures": "بیٹہ خصوصیات"
 }
