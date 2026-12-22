@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"apihelp-query+betafeatures-summary": "سارے بِیٹا فیچراں دی لسٹ"
+	"apihelp-query+betafeatures-summary": "سارے بِیٹا فیچراں دی لسٹ",
+	"apihelp-query+betafeatures-example-1": "سارے دستیاب بیٹا خصوصیتاں گھنو تے وکھاوو کتنے صارف انہاں نوں فعال کیتے",
+	"apihelp-query+betafeatures-param-counts": "کیا ایہ گھنݨا اے جو کتنے صارف کہیں خاص ترجیح نوں فعال کیتے۔"
 }

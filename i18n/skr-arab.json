@@ -1,13 +1,25 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"betafeatures-auto-enroll": "زیادہ تر بیٹا خصوصیات خود آن کرو",
+	"betafeatures-auto-enroll-help": "کجھ بیٹا خصوصیات وچ حیران تبدیلیاں تھی سڳدیاں ہن، تے ایں کیتے {{GENDER:|تہاکوں}} خود شامل تھیوݨا پوسی۔",
+	"betafeatures-desc": "ورتکار کوں وکی تے او خصوصیات آن یا بند کرݨ ݙیندے جیڑھیاں ہݨے تیار کائنی",
 	"betafeatures-extension-type": "بیٹہ خصوصیات",
+	"betafeatures-section-desc": "اتھاں {{PLURAL:$1|ہک نویں خصوصیت ہے|کجھ نویاں خصوصیات ہن}} جنہاں بارے اساں {{SITENAME}} کیتے سوچیندے پئے ہیں۔ مہربانی کر تے {{PLURAL:$1|اینکوں|انہاں کوں}} آزماؤ تے اپݨے خیال ݙیوو، تاں جو اساں تہاݙی رائے دی بنیاد تے {{PLURAL:$1|اینکوں|انہاں کوں}} بہتر بݨا سڳوں۔",
 	"betafeatures-toplink": "آزمائشی",
+	"betafeatures-feature-autoenrolled": "خود شامل خصوصیت",
 	"mw-ui-feature-discuss": "بحث مباحثہ",
 	"mw-ui-feature-info": "معلومات",
+	"mw-ui-feature-requirements-betafeatures": "ایں خصوصیت کیتے اڳلیاں {{PLURAL:$1|خصوصیت|خصوصیات}} آن ہووݨیاں چاہیدیاں ہن:",
+	"mw-ui-feature-requirements-browser": "اڳلا {{PLURAL:$1|براؤزر مدد کائنی ݙتی ویندی|براؤزراں دی مدد کائنی ݙتی ویندی}}:",
+	"mw-ui-feature-requirements-javascript": "ایں خصوصیت کیتے JavaScript لوڑھی ہے۔",
+	"mw-ui-feature-requirements-skins": "ایہ خصوصیت صرف {{PLURAL:$1|اڳلی جلد|اڳلیاں جلداں}} نال کم کریندی ہے:",
+	"mw-ui-feature-user-count": "{{PLURAL:$1|ہک ورتکار|$1 ورتکار|0=کوئی ورتکار کائنی}} ایہ خاصیت آزمیندے پئے ہن۔",
 	"prefs-betafeatures": "بیٹا خصوصیات",
+	"prefs-description-betafeatures": "تازہ تر زیر عمل خصوصیات آزماؤ تے رائے ݙیوو۔",
 	"tooltip-pt-betafeatures": "بیٹہ خصوصیات"
 }
